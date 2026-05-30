@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rock-paper-sciccor</title>
+    <link rel="stylesheet" href="game.css" />
+  </head>
+  <body>
+    <h1>play rock-paper -sciccor</h1>
+
+    <div class="moves">
+      <div class="move" id="rock">
+        <img src="./img/rock.jpg" alt="rock" />
+      </div>
+      <div class="move" id="paper">
+        <img src="./img/paper.jpg" alt="paper" />
+      </div>
+      <div class="move" id="sciccor">
+        <img src="./img/siccor.jpg" alt="sciccor" />
+      </div>
+    </div>
+
+    <div class="score">
+      <div class="player">
+        <p id="user_score">0</p>
+        <p>player</p>
+      </div>
+      <div class="computer">
+        <p id="comp_score">0</p>
+        <p>computer</p>
+      </div>
+    </div>
+    <div class="msg_container">
+      <p class="msg">play your move!</p>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
